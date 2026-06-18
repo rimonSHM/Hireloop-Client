@@ -12,7 +12,7 @@ import {
   CircleCheck,
 } from "@gravity-ui/icons";
 import { DashboardStats } from "@/components/DashboardStats";
-import DashboardTable, { DashboardTablePage } from "@/components/DashboardTable";
+
 
 const RecruiterDashboardHomePage = () => {
   const { data: session, isPending } = useSession();
@@ -38,7 +38,7 @@ const RecruiterDashboardHomePage = () => {
 
       <div className="w-full">
         <DashboardStats statsData={recruiterStats} />
-        <DashboardTable></DashboardTable>
+       
       </div>
 
      

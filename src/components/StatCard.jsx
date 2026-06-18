@@ -18,6 +18,7 @@ export const StatCard = ({ title, value, icon: Icon, className = "" }) => {
                 <div className="flex flex-col gap-2">
                     <span className="text-sm font-medium text-neutral-400">
                         {title}
+        
                     </span>
                     <span className="text-3xl font-semibold text-white tracking-tight">
                         {value}
